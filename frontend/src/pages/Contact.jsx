@@ -46,7 +46,7 @@ const Contact = () => {
             Get in <span className="text-accu-red">Touch</span>
           </motion.h1>
           <p className="text-xl text-blue-100 max-w-2xl mx-auto">
-            Ready to secure your business? Our team of experts is here to help you navigate your technology needs.
+            Ready to optimize your industrial operations? Our team of experts is here to solve your complex engineering bottlenecks.
           </p>
         </div>
       </section>

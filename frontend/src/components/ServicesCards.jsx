@@ -1,37 +1,37 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Shield, Cloud, Cpu, BarChart, Lock, Globe } from 'lucide-react';
+import { Settings, Cpu, HardDrive, Zap, Gauge, Factory } from 'lucide-react';
 
 const services = [
   {
-    title: 'Cybersecurity',
-    desc: 'Protecting your digital assets with advanced threat detection and mitigation strategies.',
-    icon: <Shield className="w-8 h-8 text-accu-red" />,
-  },
-  {
-    title: 'Cloud Solutions',
-    desc: 'Scalable, secure cloud infrastructure designed for modern enterprise performance.',
-    icon: <Cloud className="w-8 h-8 text-accu-blue" />,
-  },
-  {
-    title: 'Tech Consulting',
-    desc: 'Strategic guidance to align technology with your business objectives and growth.',
+    title: 'Process Automation',
+    desc: 'Robust PLC, SCADA, HMI, and DCS frameworks that modernize workflows and minimize downtime.',
     icon: <Cpu className="w-8 h-8 text-accu-red" />,
   },
   {
-    title: 'Data Analytics',
-    desc: 'Transforming raw data into actionable insights to drive informed decision making.',
-    icon: <BarChart className="w-8 h-8 text-accu-blue" />,
+    title: 'Control Panel Manufacturing',
+    desc: 'Custom-manufactured MCC, PCC, VFD, and Relay panels built for demanding conditions.',
+    icon: <HardDrive className="w-8 h-8 text-accu-blue" />,
   },
   {
-    title: 'Identity Access',
-    desc: 'Managing secure access to resources across your entire global infrastructure.',
-    icon: <Lock className="w-8 h-8 text-accu-red" />,
+    title: 'System Integration',
+    desc: 'Expert PLC programming and bespoke SCADA/HMI application development for cohesive architectures.',
+    icon: <Settings className="w-8 h-8 text-accu-red" />,
   },
   {
-    title: 'Digital Workspace',
-    desc: 'Empowering remote and hybrid teams with collaborative, secure digital environments.',
-    icon: <Globe className="w-8 h-8 text-accu-blue" />,
+    title: 'Electrical Solutions',
+    desc: 'End-to-end High Tension (HT) and Low Tension (LT) electrical designs and flawless installation.',
+    icon: <Zap className="w-8 h-8 text-accu-blue" />,
+  },
+  {
+    title: 'Specialized Instrumentation',
+    desc: 'Comprehensive instrumentation engineering spanning design, accurate calibration, and precise installation.',
+    icon: <Gauge className="w-8 h-8 text-accu-red" />,
+  },
+  {
+    title: 'Turnkey Engineering',
+    desc: 'From initial feasibility consultations and planning to end-to-end execution and seamless handover.',
+    icon: <Factory className="w-8 h-8 text-accu-blue" />,
   },
 ];
 
@@ -40,10 +40,10 @@ const Services = () => {
     <section id="services" className="py-24 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-accu-red font-bold tracking-wider uppercase text-sm mb-3">Our Expertise</h2>
-          <h3 className="text-4xl font-bold text-gray-900 mb-4">Driving Global Innovation</h3>
+          <h2 className="text-accu-red font-bold tracking-wider uppercase text-sm mb-3">Our Capabilities</h2>
+          <h3 className="text-4xl font-bold text-gray-900 mb-4">Comprehensive Solutions for Modern Industries</h3>
           <p className="text-gray-600 max-w-2xl mx-auto">
-            We offer a comprehensive suite of technology solutions designed to secure and accelerate your business digital journey.
+            From conceptual design to final commissioning, our high-performance engineering suites optimize your infrastructure to guarantee operational continuity and scalability.
           </p>
         </div>
 

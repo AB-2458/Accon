@@ -14,7 +14,7 @@ const Footer = () => {
               <img src={logo} alt="AccuOn" className="h-12 w-auto brightness-0 invert" />
             </Link>
             <p className="text-gray-400 mb-6">
-              Empowering global enterprises with cutting-edge cybersecurity and technology solutions.
+              Empowering industrial enterprises with cutting-edge automation and engineering solutions.
             </p>
             <div className="flex space-x-4">
               <a href="#" className="text-gray-400 hover:text-white transition-colors"><User size={20} /></a>
@@ -27,10 +27,10 @@ const Footer = () => {
           <div>
             <h3 className="text-lg font-semibold mb-6">Services</h3>
             <ul className="space-y-4 text-gray-400">
-              <li><Link to="/#services" className="hover:text-white transition-colors">Cybersecurity</Link></li>
-              <li><Link to="/#services" className="hover:text-white transition-colors">Cloud Solutions</Link></li>
-              <li><Link to="/#services" className="hover:text-white transition-colors">IT Consulting</Link></li>
-              <li><Link to="/#services" className="hover:text-white transition-colors">Digital Transformation</Link></li>
+              <li><Link to="/#services" className="hover:text-white transition-colors">Process Automation</Link></li>
+              <li><Link to="/#services" className="hover:text-white transition-colors">Panel Manufacturing</Link></li>
+              <li><Link to="/#services" className="hover:text-white transition-colors">System Integration</Link></li>
+              <li><Link to="/#services" className="hover:text-white transition-colors">Turnkey Solutions</Link></li>
             </ul>
           </div>
 

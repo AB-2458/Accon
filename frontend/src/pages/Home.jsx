@@ -57,12 +57,12 @@ const Home = () => {
             </div>
             <div className="lg:w-1/2">
               <h2 className="text-accu-blue font-bold tracking-wider uppercase text-sm mb-3">Who We Are</h2>
-              <h3 className="text-4xl font-bold text-gray-900 mb-6">Innovative Technology Partner for Scale-ups and Enterprises</h3>
+              <h3 className="text-4xl font-bold text-gray-900 mb-6">A Decade of Engineering Excellence & Proven Results</h3>
               <p className="text-gray-600 text-lg mb-8 leading-relaxed">
-                Accuon delivers end-to-end technology solutions that empower businesses to innovate and thrive in an increasingly complex digital landscape. From robust cybersecurity to seamless cloud integration, we are your trusted partner in digital excellence.
+                For over ten years, we have positioned ourselves as a trusted industrial engineering and automation partner. We blend deep technical domain expertise with an intimate understanding of complex operational demands.
               </p>
               <ul className="space-y-4 mb-8">
-                {['Security-First Architecture', 'Global Delivery Network', 'Enterprise-Grade Compliance', 'Elite Team of Experts'].map((item, i) => (
+                {['10+ Years Industrial Expertise', '60+ Turnkey Projects Executed', '100% Commitment to Quality', 'End-to-end Project Delivery'].map((item, i) => (
                   <li key={i} className="flex items-center space-x-3 text-gray-700 font-medium">
                     <span className="w-6 h-6 bg-accu-red/10 text-accu-red rounded-full flex items-center justify-center text-xs">✓</span>
                     <span>{item}</span>
@@ -104,8 +104,8 @@ const Home = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-end mb-16">
             <div>
-              <h2 className="text-accu-red font-bold tracking-wider uppercase text-sm mb-3">Insights</h2>
-              <h3 className="text-4xl font-bold text-gray-900">Latest from Accuon Pulse</h3>
+              <h2 className="text-accu-red font-bold tracking-wider uppercase text-sm mb-3">News & Updates</h2>
+              <h3 className="text-4xl font-bold text-gray-900">Latest from Our Projects</h3>
             </div>
             <button className="hidden md:flex items-center space-x-2 text-accu-blue font-bold hover:text-accu-red transition-colors">
               <span>View All News</span>

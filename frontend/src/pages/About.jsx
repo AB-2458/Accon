@@ -13,10 +13,10 @@ const About = () => {
             animate={{ opacity: 1, y: 0 }}
             className="text-5xl font-bold text-gray-900 mb-6"
           >
-            Engineering Trust in the <span className="text-accu-red">Digital Age</span>
+            Engineering Trust in the <span className="text-accu-red">Industrial Sector</span>
           </motion.h1>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-            Accuon is a leading global technology solutions company dedicated to helping organizations navigate the complexities of cybersecurity, cloud, and digital transformation.
+            Accon is a trusted industrial engineering and automation partner. We blend deep technical domain expertise with an intimate understanding of complex operational demands.
           </p>
         </div>
       </section>
@@ -37,7 +37,7 @@ const About = () => {
               </div>
               <h3 className="text-3xl font-bold mb-6 text-gray-900">Our Mission</h3>
               <p className="text-gray-600 text-lg leading-relaxed">
-                To empower global enterprises by providing innovative, secure, and scalable technology solutions that drive business value and competitive advantage.
+                To empower industrial enterprises by providing robust, safe, and scalable engineering and automation solutions that drive operational continuity and maximum ROI.
               </p>
             </motion.div>
 
@@ -53,7 +53,7 @@ const About = () => {
               </div>
               <h3 className="text-3xl font-bold mb-6 text-gray-900">Our Vision</h3>
               <p className="text-gray-600 text-lg leading-relaxed">
-                To be the world's most trusted partner for technology-led transformation, setting the standard for excellence in cybersecurity and digital engineering.
+                To be the industry's most trusted partner for engineering-led transformation, setting the benchmark for precision in industrial automation and system integration.
               </p>
             </motion.div>
           </div>
@@ -72,10 +72,10 @@ const About = () => {
             <div className="absolute left-1/2 transform -translate-x-1/2 h-full w-0.5 bg-gray-800 hidden md:block" />
             
             {[
-              { year: '2012', title: 'Founding', desc: 'Accuon was founded in Toronto, Canada with a vision to redefine enterprise IT.' },
-              { year: '2015', title: 'Global Expansion', desc: 'Opened our first international delivery center in Mumbai, India.' },
-              { year: '2018', title: 'Cybersecurity Focus', desc: 'Launched our dedicated Cybersecurity Operations Center (CSOC).' },
-              { year: '2023', title: 'Innovation Milestone', desc: 'Ranked among the top 10 specialized technology consultants globally.' },
+              { year: '2014', title: 'Founding', desc: 'Starting as a specialized control panel manufacturing unit.' },
+              { year: '2017', title: 'Automation Division', desc: 'Expanded into full-scale PLC, SCADA, and DCS system integration.' },
+              { year: '2020', title: 'Turnkey Excellence', desc: 'Delivered our 50th successful turnkey project across core industries.' },
+              { year: '2024', title: 'Innovation Milestone', desc: 'Recognized as a premier engineering partner for complex industrial challenges.' },
             ].map((milestone, idx) => (
               <div key={idx} className={`flex flex-col md:flex-row items-center ${idx % 2 === 0 ? 'md:flex-row-reverse' : ''}`}>
                 <div className="md:w-1/2 p-4" />
@@ -119,32 +119,32 @@ const About = () => {
                  className="p-8 border-2 border-gray-100 rounded-2xl flex flex-col items-center text-center"
               >
                 <Award size={48} className="text-accu-red mb-4" />
-                <h6 className="font-bold">ISO 27001</h6>
-                <p className="text-xs text-gray-400">Certified Information Security</p>
+                <h6 className="font-bold">ISO 9001</h6>
+                <p className="text-xs text-gray-400">Quality Management System</p>
               </motion.div>
               <motion.div 
                  whileHover={{ scale: 1.05 }}
                  className="p-8 border-2 border-gray-100 rounded-2xl flex flex-col items-center text-center"
               >
                 <ShieldCheck size={48} className="text-accu-blue mb-4" />
-                <h6 className="font-bold">SOC 2 Type II</h6>
-                <p className="text-xs text-gray-400">Compliance Audited</p>
+                <h6 className="font-bold">Safety First</h6>
+                <p className="text-xs text-gray-400">Zero LTI Audited</p>
               </motion.div>
               <motion.div 
                  whileHover={{ scale: 1.05 }}
                  className="p-8 border-2 border-gray-100 rounded-2xl flex flex-col items-center text-center"
               >
                 <Award size={48} className="text-accu-blue mb-4" />
-                <h6 className="font-bold">PCI DSS</h6>
-                <p className="text-xs text-gray-400">Payment Security Standard</p>
+                <h6 className="font-bold">IEC 61439</h6>
+                <p className="text-xs text-gray-400">Control Panel Standards</p>
               </motion.div>
               <motion.div 
                  whileHover={{ scale: 1.05 }}
                  className="p-8 border-2 border-gray-100 rounded-2xl flex flex-col items-center text-center"
               >
                 <ShieldCheck size={48} className="text-accu-red mb-4" />
-                <h6 className="font-bold">HIPAA</h6>
-                <p className="text-xs text-gray-400">Healthcare Data Privacy</p>
+                <h6 className="font-bold">Industrial Grade</h6>
+                <p className="text-xs text-gray-400">Hazardous Area Compliance</p>
               </motion.div>
             </div>
           </div>

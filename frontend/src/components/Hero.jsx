@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { ArrowRight, ShieldCheck, Globe, Zap } from 'lucide-react';
+import { ArrowRight, ShieldCheck, Globe } from 'lucide-react';
 
 const Hero = () => {
   return (
@@ -18,13 +18,13 @@ const Hero = () => {
           >
             <div className="inline-flex items-center space-x-2 px-3 py-1 bg-accu-red/10 text-accu-red rounded-full text-sm font-semibold mb-6">
               <ShieldCheck size={16} />
-              <span>Next-Gen Cybersecurity Solutions</span>
+              <span>Industrial Engineering & Automation Solutions</span>
             </div>
             <h1 className="text-5xl lg:text-7xl font-bold text-gray-900 leading-tight mb-6">
-              Securing the <span className="text-accu-blue">Future</span> of <span className="text-accu-red">Enterprise</span> Technology.
+              Empowering <span className="text-accu-blue">Industry</span> Through Intelligent <span className="text-accu-red">Automation</span>.
             </h1>
             <p className="text-xl text-gray-600 mb-10 max-w-lg">
-              Accuon provides world-class cybersecurity, cloud architecture, and technology consulting to help you scale safely and confidently.
+              Deliver operational excellence with state-of-the-art process automation, integrated systems, and turnkey engineering solutions built for the future of industry.
             </p>
             <div className="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
               <button className="btn-primary py-4 px-8 text-lg flex items-center justify-center space-x-2 shadow-xl hover:-translate-y-1 transform transition-all">
@@ -45,8 +45,8 @@ const Hero = () => {
           >
             <div className="relative z-10 rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
                <img 
-                 src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=800" 
-                 alt="Cybersecurity" 
+                 src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=800" 
+                 alt="Industrial Automation" 
                  className="w-full h-auto"
                />
             </div>

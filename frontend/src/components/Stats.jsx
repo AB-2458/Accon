@@ -2,10 +2,10 @@ import React from 'react';
 import { motion } from 'framer-motion';
 
 const stats = [
-  { label: 'Global Clients', value: '200+', color: 'text-accu-red' },
-  { label: 'Projects Delivered', value: '500+', color: 'text-accu-blue' },
-  { label: 'Experts Team', value: '150+', color: 'text-accu-red' },
-  { label: 'Years Experience', value: '12+', color: 'text-accu-blue' },
+  { label: 'Years Experience', value: '10+', color: 'text-accu-red' },
+  { label: 'Turnkey Projects', value: '60+', color: 'text-accu-blue' },
+  { label: 'Commitment to Quality', value: '100%', color: 'text-accu-red' },
+  { label: 'Industries Served', value: '6+', color: 'text-accu-blue' },
 ];
 
 const Stats = () => {
